@@ -76,10 +76,9 @@ PRD.md         产品需求文档（V0.3）
 python -m http.server 8000 --directory dist
 ```
 
-打开 [http://127.0.0.1:8000/#p=01](http://127.0.0.1:8000/#p=01)。也可以直接双击 `dist/index.html`，但建议通过本地服务器打开，避免部分浏览器对本地文件的限制。
 
 ## 项目文档
-
+- prd文档 飞书链接：https://my.feishu.cn/wiki/YEEHww4OZiQRmVkuoyYc9arTnLd，点击可直接跳转
 - [PRD.md](PRD.md)：产品需求文档 V0.3，包含目标用户、价值主张、页面级规则、异常状态、埋点框架与验收口径。
 - [docs/](docs/)：整体产品思维导图、需求映射图、行程规划与社区内容数据流程图。
 
