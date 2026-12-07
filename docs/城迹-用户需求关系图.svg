@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#61748e"/>
+    </marker>
+    <marker id="loop-arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7e67b1"/>
+    </marker>
+  </defs>
+  <rect width="1800" height="1120" fill="#f7f9fc"/>
+  <text x="60" y="84" font-family="Microsoft YaHei, sans-serif" font-size="44" font-weight="700" fill="#17243b">城迹｜用户、需求与产品关系图</text>
+  <text x="60" y="129" font-family="Microsoft YaHei, sans-serif" font-size="21" fill="#61718a">同一位用户从获得灵感到分享经历，地点与行程贯穿整个过程</text>
+
+  <text x="60" y="190" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#53647d">用户状态</text>
+  <rect x="180" y="155" width="260" height="58" rx="29" fill="#d9efec"/>
+  <text x="232" y="193" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#1a766e">灵感探索者</text>
+  <path d="M454 184 H493" stroke="#93a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="510" y="155" width="260" height="58" rx="29" fill="#dfe9fd"/>
+  <text x="562" y="193" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#3766bc">自主规划者</text>
+  <path d="M784 184 H823" stroke="#93a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="840" y="155" width="260" height="58" rx="29" fill="#f9ead2"/>
+  <text x="926" y="193" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#93651d">出游者</text>
+  <path d="M1114 184 H1153" stroke="#93a3b8" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="1170" y="155" width="260" height="58" rx="29" fill="#e9dff7"/>
+  <text x="1256" y="193" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#7654a0">分享者</text>
+  <text x="1480" y="191" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#61718a">角色可由同一人连续经历</text>
+
+  <rect x="60" y="265" width="390" height="595" rx="22" fill="#ffffff" stroke="#dce6ed" stroke-width="2"/>
+  <rect x="60" y="265" width="390" height="80" rx="22" fill="#d9efec"/>
+  <text x="91" y="318" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#1a766e">01  日常发现</text>
+  <text x="91" y="390" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#17243b">这座小城有哪些符合兴趣的地点？</text>
+  <line x1="91" y1="421" x2="419" y2="421" stroke="#e1e9f0"/>
+  <text x="91" y="463" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">用户带入</text>
+  <text x="91" y="497" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">想去的城市、兴趣主题</text>
+  <text x="91" y="529" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">外部帖子中的地点线索</text>
+  <text x="91" y="583" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">城迹提供</text>
+  <text x="91" y="617" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">城市攻略、主题与地点详情</text>
+  <text x="91" y="649" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">将站内地点加入旅行清单</text>
+  <rect x="91" y="692" width="328" height="72" rx="14" fill="#e7f5f2"/>
+  <text x="112" y="738" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#1a766e">输出：想去地点清单</text>
+  <text x="91" y="814" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#67778b">替代方式：攻略社区、小红书</text>
+
+  <path d="M454 727 H480" stroke="#61748e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="485" y="265" width="390" height="595" rx="22" fill="#ffffff" stroke="#dce6ed" stroke-width="2"/>
+  <rect x="485" y="265" width="390" height="80" rx="22" fill="#dfe9fd"/>
+  <text x="516" y="318" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#3766bc">02  出游前规划</text>
+  <text x="516" y="390" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#17243b">这些地点怎样排成可执行路线？</text>
+  <line x1="516" y1="421" x2="844" y2="421" stroke="#e1e9f0"/>
+  <text x="516" y="463" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">用户带入</text>
+  <text x="516" y="497" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">地点清单、出游日期与起点</text>
+  <text x="516" y="529" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">可用时间、交通方式与偏好</text>
+  <text x="516" y="583" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">城迹提供</text>
+  <text x="516" y="617" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">手动编排或生成多个方案</text>
+  <text x="516" y="649" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">调整地点顺序与停留时间</text>
+  <rect x="516" y="692" width="328" height="72" rx="14" fill="#ecf1fd"/>
+  <text x="537" y="738" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#3766bc">输出：已保存行程</text>
+  <text x="516" y="814" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#67778b">替代方式：地图、行程助手、OTA</text>
+
+  <path d="M879 727 H905" stroke="#61748e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="910" y="265" width="390" height="595" rx="22" fill="#ffffff" stroke="#dce6ed" stroke-width="2"/>
+  <rect x="910" y="265" width="390" height="80" rx="22" fill="#f9ead2"/>
+  <text x="941" y="318" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#93651d">03  出游中使用</text>
+  <text x="941" y="390" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#17243b">计划变化后，如何继续安排行程？</text>
+  <line x1="941" y1="421" x2="1269" y2="421" stroke="#e1e9f0"/>
+  <text x="941" y="463" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">用户带入</text>
+  <text x="941" y="497" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">已保存行程</text>
+  <text x="941" y="529" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">实际时间与现场情况</text>
+  <text x="941" y="583" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">城迹提供</text>
+  <text x="941" y="617" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">查看当天站点与路线概览</text>
+  <text x="941" y="649" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">修改计划中行程的详情</text>
+  <rect x="941" y="692" width="328" height="72" rx="14" fill="#fdf2de"/>
+  <text x="962" y="738" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#93651d">输出：调整后的行程</text>
+  <text x="941" y="814" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#67778b">替代方式：地图工具、备忘录</text>
+
+  <path d="M1304 727 H1330" stroke="#61748e" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="1335" y="265" width="390" height="595" rx="22" fill="#ffffff" stroke="#dce6ed" stroke-width="2"/>
+  <rect x="1335" y="265" width="390" height="80" rx="22" fill="#e9dff7"/>
+  <text x="1366" y="318" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#7654a0">04  出游后分享</text>
+  <text x="1366" y="390" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#17243b">怎样让经历方便自己和他人参考？</text>
+  <line x1="1366" y1="421" x2="1694" y2="421" stroke="#e1e9f0"/>
+  <text x="1366" y="463" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">用户带入</text>
+  <text x="1366" y="497" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">照片、文字与打卡地点</text>
+  <text x="1366" y="529" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">用户确认的行程</text>
+  <text x="1366" y="583" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#668096">城迹提供</text>
+  <text x="1366" y="617" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">发布记录并关联路线</text>
+  <text x="1366" y="649" font-family="Microsoft YaHei, sans-serif" font-size="19" fill="#34445d">浏览、点赞与收藏分享</text>
+  <rect x="1366" y="692" width="328" height="72" rx="14" fill="#f1eafb"/>
+  <text x="1387" y="738" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#7654a0">输出：带路线的出游记录</text>
+  <text x="1366" y="814" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#67778b">替代方式：旅行社区、相册</text>
+
+  <path d="M1530 866 V932 H255 V866" fill="none" stroke="#7e67b1" stroke-width="4" marker-end="url(#loop-arrow)"/>
+  <rect x="644" y="897" width="512" height="62" rx="31" fill="#f7f9fc"/>
+  <text x="684" y="937" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#7654a0">分享的路线成为下一位用户的旅行灵感</text>
+
+  <rect x="60" y="978" width="1665" height="60" rx="15" fill="#e8eef9"/>
+  <text x="88" y="1017" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#365da8">关键关系：地点连接发现与规划；行程连接规划、出游与分享。</text>
+  <text x="60" y="1081" font-family="Microsoft YaHei, sans-serif" font-size="18" fill="#61718a">当前方案边界：外部帖子自动导入、实时导航和自动记录实际轨迹尚未在原型中定义。</text>
+</svg>

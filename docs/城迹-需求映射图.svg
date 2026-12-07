@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1240" viewBox="0 0 2000 1240">
+  <rect width="2000" height="1240" fill="#ffffff"/>
+  <text x="70" y="75" font-family="Microsoft YaHei, sans-serif" font-size="42" font-weight="700" fill="#1f2a3d">城迹｜产品需求关系图</text>
+
+  <rect x="70" y="105" width="900" height="70" rx="15" fill="#eef2fb"/>
+  <text x="100" y="150" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#31466d">用户：灵感探索者 · 自主规划者 · 出游分享者</text>
+  <rect x="990" y="105" width="940" height="70" rx="15" fill="#eef2fb"/>
+  <text x="1020" y="150" font-family="Microsoft YaHei, sans-serif" font-size="23" fill="#31466d">场景：日常种草 · 行前规划 · 出游中 · 出游后</text>
+
+  <rect x="70" y="208" width="140" height="48" rx="8" fill="#e4a000"/>
+  <text x="91" y="241" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#ffffff">需求目标</text>
+  <rect x="70" y="265" width="1860" height="900" rx="8" fill="#fffefb" stroke="#e4a000" stroke-width="2"/>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#67748a">
+    <text x="124" y="310">用户行为</text>
+    <text x="370" y="310">具体任务</text>
+    <text x="1110" y="310">城迹模块</text>
+    <text x="1580" y="310">现有替代方式</text>
+  </g>
+
+  <g fill="none" stroke="#737d8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M285 512 H330 M330 382 V642 M330 382 H365 M330 512 H365 M330 642 H365"/>
+    <path d="M475 382 H505 V360 H540 M505 382 V405 H540"/>
+    <path d="M475 512 H505 V490 H540 M505 512 V535 H540"/>
+    <path d="M475 642 H505 V620 H540 M505 642 V665 H540"/>
+
+    <path d="M285 794 H365 M475 794 H505 V770 H540 M505 794 V815 H540"/>
+    <path d="M285 1012 H330 M330 945 V1075 M330 945 H365 M330 1075 H365"/>
+    <path d="M475 945 H540 M475 1075 H540"/>
+  </g>
+
+  <g fill="none" stroke="#bec6d0" stroke-width="3" stroke-linecap="round">
+    <path d="M790 360 C920 360 960 382 1085 382 M790 405 C920 405 960 382 1085 382"/>
+    <path d="M790 490 C920 490 960 512 1085 512 M790 535 C920 535 960 512 1085 512"/>
+    <path d="M790 620 C920 620 960 642 1085 642 M790 665 C920 665 960 642 1085 642"/>
+    <path d="M790 770 C920 770 960 794 1085 794 M790 815 C920 815 960 794 1085 794"/>
+    <path d="M790 945 C920 945 960 1012 1085 1012 M790 1075 C920 1075 960 1012 1085 1012"/>
+    <path d="M1345 382 H1550 M1345 512 H1550 M1345 642 H1550 M1345 794 H1550 M1345 1012 H1550"/>
+  </g>
+
+  <rect x="105" y="390" width="180" height="245" rx="12" fill="#e5e8f2" stroke="#8d97a8" stroke-width="2"/>
+  <text x="143" y="527" font-family="Microsoft YaHei, sans-serif" font-size="50" font-weight="700" fill="#273247">输入</text>
+  <rect x="105" y="735" width="180" height="118" rx="12" fill="#f8eed8" stroke="#c4ac78" stroke-width="2"/>
+  <text x="142" y="805" font-family="Microsoft YaHei, sans-serif" font-size="44" font-weight="700" fill="#624e2c">行中</text>
+  <rect x="105" y="908" width="180" height="208" rx="12" fill="#e1f0ec" stroke="#86aaa2" stroke-width="2"/>
+  <text x="143" y="1027" font-family="Microsoft YaHei, sans-serif" font-size="50" font-weight="700" fill="#2d5a51">输出</text>
+
+  <g font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#293448">
+    <text x="365" y="390">找地点</text>
+    <text x="365" y="520">存地点</text>
+    <text x="365" y="650">排行程</text>
+    <text x="365" y="802">查 / 改</text>
+    <text x="365" y="953">晒经历</text>
+    <text x="365" y="1083">分享路线</text>
+  </g>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#34445d">
+    <text x="540" y="367">城市攻略 · 主题</text>
+    <text x="540" y="412">搜索 · 附近</text>
+    <text x="540" y="497">收藏地点</text>
+    <text x="540" y="542">按城市管理</text>
+    <text x="540" y="627">手动排序</text>
+    <text x="540" y="672">生成路线方案</text>
+    <text x="540" y="777">查看当天安排</text>
+    <text x="540" y="822">调整行程详情</text>
+    <text x="540" y="952">照片 · 打卡</text>
+    <text x="540" y="1082">关联行程</text>
+  </g>
+
+  <g font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <rect x="1085" y="343" width="260" height="78" rx="12" fill="#7184c7"/>
+    <text x="1215" y="392">发现</text>
+    <rect x="1085" y="473" width="260" height="78" rx="12" fill="#7184c7"/>
+    <text x="1215" y="522">旅行清单</text>
+    <rect x="1085" y="603" width="260" height="78" rx="12" fill="#7184c7"/>
+    <text x="1215" y="652">行程规划</text>
+    <rect x="1085" y="755" width="260" height="78" rx="12" fill="#7184c7"/>
+    <text x="1215" y="804">行程管理</text>
+    <rect x="1085" y="970" width="260" height="84" rx="12" fill="#7184c7"/>
+    <text x="1215" y="1023">社区 / 我的</text>
+  </g>
+
+  <g font-family="Microsoft YaHei, sans-serif" font-size="22" text-anchor="middle" fill="#34445d">
+    <rect x="1550" y="343" width="300" height="78" rx="12" fill="#eef0f3"/>
+    <text x="1700" y="392">攻略社区</text>
+    <rect x="1550" y="473" width="300" height="78" rx="12" fill="#eef0f3"/>
+    <text x="1700" y="522">地图收藏 / 笔记</text>
+    <rect x="1550" y="603" width="300" height="78" rx="12" fill="#eef0f3"/>
+    <text x="1700" y="652">行程助手 / 综合 App</text>
+    <rect x="1550" y="755" width="300" height="78" rx="12" fill="#eef0f3"/>
+    <text x="1700" y="804">地图工具 / 备忘录</text>
+    <rect x="1550" y="970" width="300" height="84" rx="12" fill="#eef0f3"/>
+    <text x="1700" y="1023">图文社区 / 相册</text>
+  </g>
+</svg>
