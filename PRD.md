@@ -1,6 +1,6 @@
 # ROVE PRD
 
-版本：V0.2｜状态：讨论稿｜更新：2026-12-01
+PRD文档链接：https://my.feishu.cn/wiki/YEEHww4OZiQRmVkuoyYc9arTnLd
 
 ## 一、产品概述
 
